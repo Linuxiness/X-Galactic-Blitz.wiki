@@ -1,7 +1,7 @@
-## Don't miss me 🤗
+## Don't miss me 🥺
 
-Proveri README 🤗
 
+[Proveri README 🥺](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/READ-ME--%F0%9F%98%A5-%F0%9F%A5%BA)
 
 
 ## Info
