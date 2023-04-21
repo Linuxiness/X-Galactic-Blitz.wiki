@@ -11,7 +11,7 @@ ovde moze i tabele (kreiraj ovde direktno u markdown (da bi bilo pregledno.. ) )
 da bi bilo pregledno.. 
 
 
-## Resources: 
+## Resources
 [Table generator (choose markdown)](https://tablesgenerator.com/markdown_tables)
 
 [Gaphor](https://gaphor.org/download/)
