@@ -11,6 +11,11 @@ ovde moze i tabele (kreiraj ovde direktno u markdown (da bi bilo pregledno.. ) )
 da bi bilo pregledno.. 
 
 
+
+
+> Please, ako zelis da izmenis (samo ako oces da _obrises nesto, i dodas nesto bolje na njegovo mesto_, ovo **ne vazi ako samo zelis da dodaš nove informacije (slobodno dodaj novo)**) nesto u ovoj wiki, a da je to već nešto piše na tom mestu (želiš da ažuriraš), nemoj tek tako da overwrite, nego u Discussion prvo .. (dovoljno, je samo makar, da announce da si to izmenio, kako bi se znalo da se nesto izmenilo)
+
+
 ## Resources
 [Table generator (choose markdown)](https://tablesgenerator.com/markdown_tables)
 
