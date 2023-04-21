@@ -25,6 +25,11 @@ group3 -
 
 
 # Guidelines for project
+
+> EJ, TI, PROČITAJ OVO ZATO ŠTO: `When a programmer first creates his code, only he and God know how it works, and after a few months only God knows` <br>
+> Nemoj da zezneš ovo, da svakog zbuniš, pročitaj do kraja, i `take it to heart`
+
+
 Ovo su guidelines, kojeg se drzimo, da bi bilo consistent i čitljivo, pridržavaj se toga .. 
 
 
