@@ -1,1 +1,1 @@
-main.py - glavni dio aplikacije odgovoran za pokretanje svega
+`main.py` - glavni dio aplikacije odgovoran za pokretanje svega
