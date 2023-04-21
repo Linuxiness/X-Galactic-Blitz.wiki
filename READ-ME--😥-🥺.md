@@ -103,6 +103,12 @@ Labels bez broja, vazi za cijeli program, van vašeg dijela posla, koji treba il
 Takođe, ako oćeš, koristi [Milestones](https://github.com/Linuxiness/X-Galactic-Blitz/milestones), da lakse organizujes issues na kojima radis trenutno. 
 I time je to kao tracker, kolko je odrađeno.. i kada i šta.. 
 
+
+## Discussions
+
+I takodje, sva diskusija u okviru pod-grupica, ili cijele grupe, se obavlja isključivo kroz [Discussions](https://github.com/Linuxiness/X-Galactic-Blitz/discussions), kako bi sve moglo da se track-uje
+
+
 ---------------------------------
 
 References: 
