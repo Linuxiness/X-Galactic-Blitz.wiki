@@ -1,4 +1,11 @@
 # Opis
+##### TL;DR
+
+Suštinski šta se radi u aplikaciji, je da se pucaju vanzemaljci iz SpaceX broda, tako što se kuca do kraja riječ ispod tog vanzemaljca.
+
+Sve ostalo, je bonus 😁
+
+<br><br>
 
 ##### Šta naš projekat razlikuje od drugih ?
 
@@ -15,9 +22,6 @@ Inspirisana je sa SpaceX.
 
 <br>
 
-Suštinski šta se radi u aplikaciji, je da se pucaju vanzemaljci iz SpaceX broda, tako što se kuca do kraja riječ ispod tog vanzemaljca.
-
-Sve ostalo, je bonus 😁
 
 
 ------
