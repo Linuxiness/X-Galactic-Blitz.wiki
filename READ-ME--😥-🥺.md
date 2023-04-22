@@ -3,7 +3,7 @@
 X-Galactic-Blitz: Defending Earth with SpaceX
 
 ## Info
-Ovde (Wiki) stavljamo sve za dijagrame, use cases , dokumentaciju (moze biti korišćeno da dokumentuješ opis šta _kod_ radi, to moze i ovde, ili u samom source code biti zapisano (ovde je dobro da stoji radi preglednosti sve dokumentacije koda..  ( moras koristiti [permanent link to a code snippet](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet) i onda ce uvek referencirati na tu liniju koda.. ) ) ) 
+Ovde (Wiki) stavljamo sve za dijagrame, use cases , dokumentaciju ... 
 
 ovde moze i tabele (kreiraj ovde direktno u markdown (da bi bilo pregledno.. ) ) i sve fajlove koji se kreiraju u gaphor stavljati.. 
 da bi bilo pregledno.. 
@@ -34,7 +34,11 @@ group3 -
 
 
 -----------
+# Quick start 
 
+Vidi diskusije, počev [od pinned message-a](https://github.com/Linuxiness/X-Galactic-Blitz/discussions/17)
+
+-----------
 
 # Guidelines for project
 
@@ -125,6 +129,24 @@ I time je to kao tracker, kolko je odrađeno.. i kada i šta..
 
 I takodje, sva diskusija u okviru pod-grupica, ili cijele grupe, se obavlja isključivo kroz [Discussions](https://github.com/Linuxiness/X-Galactic-Blitz/discussions), kako bi sve moglo da se track-uje
 
+
+## Docs
+
+Docs (dokumentacija), moze biti korišćeno da dokumentuješ opis šta _kod_ radi, odnosno, njene funkcije.
+
+- Mozes staviti ovde (wiki [Dokumentacija](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview),
+u njoj, stavi sve što već ima u source code, samo referencira sa [permanent link to a code snippet](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet).
+Ovo je samo high level overview, da bi smo znali, gde se sve nalaze docs u kodu, i gde je šta sve 
+
+- A u sami source code koristiš [docstring](https://realpython.com/documenting-python-code/#documenting-your-python-code-base-using-docstrings), i taj docstring referenciras, u ovaj gore pomenuti Wiki fajl.. da je čitljivo.
+
+- Takođe je poželjno da kreiraš posebni Wiki page za docs, za taj dio, koji radis, npr. da bi u potpunosti  opisao sve veze funkcionalnosti među svim objektima, na jednom papiru.. (da, veoma je pozeljno). I ove dokumente takođe, referenciraj u Docs.. 
+
+
+
+## Comments
+[Best practices](https://stackoverflow.blog/2021/12/23/best-practices-for-writing-code-comments/)
+Ne zaboravi, ako naiđeš na kompleksniji dio, za koji ti treba online reference, da stavis u comments (Rule 6 u ovom linku), zato sto, ako je to kompleksniji dio, onda treba više context-a , da bi se rešilo, pa sa referencom na link koji ti je pomogao, olakšavaš drugom, koji treba da se pozabavi sa istim problemom. 
 
 ---------------------------------
 
