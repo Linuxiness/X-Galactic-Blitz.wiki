@@ -151,6 +151,14 @@ Ne zaboravi, ako naiđeš na kompleksniji dio, za koji ti treba online reference
 
 ---------------------------------
 
+### Safety
+Samo ja (igor), imam write permissions za `devel` i `main` branches, koji zahtevaju review od mene da bi se merge
+I takodje, branches `develop-group1`, `develop-group2`, `develop-group3`, su isto zahteva review, od bilo koga (to je ta druga osoba u pod-grupici), samo da bi se sprečilo, accidental merge u glavni koji sluzi za podgrupicu za testiranje i rad na features 
+Prvi merge-u, ovi `patch-#` koji se kreiraju, obavezno obrisite, da se ne clutter-uje :O , ostavite samo ono na čemu radite, i kada zavrsite sa branch nekim, (neki side feature ? ), i merge-ujete, zatvorite isto takodje.. 
+Samo pazite da ne obrisete `develop-group1-3`, iako msm, da neće ni dozvoliti da se obriše.. 
+
+---------
+
 References: 
 [Git](https://quickref.me/git)
 
