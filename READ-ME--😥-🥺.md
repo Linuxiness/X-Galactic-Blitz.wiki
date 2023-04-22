@@ -164,18 +164,3 @@ Samo pazite da ne obrisete `develop-group1-3`, iako msm, da neće ni dozvoliti d
 
 References: 
 [Git](https://quickref.me/git)
-
---------
-
->_Little note (igor):_ imam običaj da mešam engleski i srpski poprilično puno, zato što me programerski termini na srpski zbunjuju kada ih napišem (koje moram posle čitati (_like_ mogu li da uradim _quick lookup_ texta koji sam napisao, a da ne provedem par minuta dekodirajući značenje (srpskog) texta i termina, nego je sve značenje dekodirano sa već poznatim terminima)<br>
-Engleski je jasniji nego da smišljam koji je odgovarajući termin u srpski jezik, da ne bih morao da izmenjujem cijelu rečenicu gramatički da bi bila jasna, zbog te dodate jedne (srpske) riječi.
-
-<br>
-
->I takođe je problem u srpski, što jedna riječ ima više značenja<br>
-_scrollbar_ je na engleski, znamo šta je<br>
-_traka za pomeranje_ ili _skrol_ , je na srpski
-<br>zbunjujuće, kada ti treba jasnoća šta treba tačno da se uradi<br>
-
-> Takođe, imam običaj da napišem cijelu rečenicu na engleski. Zašto, zato što mi se ne prevodi, možda pri prevođenju izmenim originalno značenje koje mi je jasno u engleski. I onda ću se posle zbuniti kada se budem vratio na taj dio.
-
