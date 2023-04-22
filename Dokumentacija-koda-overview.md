@@ -5,5 +5,5 @@
 
 ----------------
 
-## Other Docs files link here
+## Other Docs files, link here
 
