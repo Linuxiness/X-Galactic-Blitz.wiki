@@ -8,6 +8,10 @@ Ovde (Wiki) stavljamo sve za dijagrame, use cases , dokumentaciju ...
 ovde moze i tabele (kreiraj ovde direktno u markdown (da bi bilo pregledno.. ) ) i sve fajlove koji se kreiraju u gaphor stavljati.. 
 da bi bilo pregledno.. 
 
+Wiki je reversible kao i github, u slučaju da nesto [zezneš mozes ispraviti i vratiti](https://stackoverflow.com/a/24797660/17848947) 
+
+> Please, ako zelis da izmenis (samo ako oces da _obrises nesto, i dodas nesto bolje na njegovo mesto_, ovo **ne vazi ako samo zelis da dodaš nove informacije (slobodno dodaj novo)**) nesto u ovoj wiki, a da već nešto piše na tom mestu (želiš da ažuriraš), nemoj tek tako da overwrite, nego u Discussion prvo .. (dovoljno, je samo makar, da announce da si to izmenio, kako bi se znalo da se nesto izmenilo)
+
 
 
 
