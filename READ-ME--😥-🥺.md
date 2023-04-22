@@ -177,5 +177,5 @@ _scrollbar_ je na engleski, znamo šta je<br>
 _traka za pomeranje_ ili _skrol_ , je na srpski
 <br>zbunjujuće, kada ti treba jasnoća šta treba tačno da se uradi<br>
 
-
+> Takođe, imam običaj da napišem cijelu rečenicu na engleski. Zašto, zato što mi se ne prevodi, možda pri prevođenju izmenim originalno značenje koje mi je jasno u engleski. I onda ću se posle zbuniti kada se budem vratio na taj dio.
 
