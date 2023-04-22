@@ -146,6 +146,7 @@ Ovo je samo high level overview, da bi smo znali, gde se sve nalaze docs u kodu,
 
 ## Comments
 [Best practices](https://stackoverflow.blog/2021/12/23/best-practices-for-writing-code-comments/)
+<br>
 Ne zaboravi, ako naiđeš na kompleksniji dio, za koji ti treba online reference, da stavis u comments (Rule 6 u ovom linku), zato sto, ako je to kompleksniji dio, onda treba više context-a , da bi se rešilo, pa sa referencom na link koji ti je pomogao, olakšavaš drugom, koji treba da se pozabavi sa istim problemom. 
 
 ---------------------------------
