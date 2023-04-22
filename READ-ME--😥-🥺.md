@@ -2,11 +2,23 @@
 
 X-Galactic-Blitz: Defending Earth with SpaceX
 
+## Info
+Ovde (Wiki) stavljamo sve za dijagrame, use cases , dokumentaciju (moze biti korišćeno da dokumentuješ opis šta _kod_ radi, to moze i ovde, ili u samom source code biti zapisano (ovde je dobro da stoji radi preglednosti sve dokumentacije koda..  ( moras koristiti [permanent link to a code snippet](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet) i onda ce uvek referencirati na tu liniju koda.. ) ) ) 
+
+ovde moze i tabele (kreiraj ovde direktno u markdown (da bi bilo pregledno.. ) ) i sve fajlove koji se kreiraju u gaphor stavljati.. 
+da bi bilo pregledno.. 
 
 
-U `develop` branch ide, pre no u `main`.
 
-svaka grupica, u svoj branch .. 
+
+> Please, ako zelis da izmenis (samo ako oces da _obrises nesto, i dodas nesto bolje na njegovo mesto_, ovo **ne vazi ako samo zelis da dodaš nove informacije (slobodno dodaj novo)**) nesto u ovoj wiki, a da već nešto piše na tom mestu (želiš da ažuriraš), nemoj tek tako da overwrite, nego u Discussion prvo .. (dovoljno, je samo makar, da announce da si to izmenio, kako bi se znalo da se nesto izmenilo)
+
+
+###### Note to (me) self:
+
+> U `develop` branch ide, pre no u `main`.
+
+> svaka grupica, u svoj branch .. 
 
 ---------
 ### Ko je u koju grupicu: 
@@ -26,7 +38,7 @@ group3 -
 
 # Guidelines for project
 
-> EJ, TI, PROČITAJ OVO ZATO ŠTO: `When a programmer first creates his code, only he and God know how it works, and after a few months only God knows` <br>
+> EJ, TI, **PROČITAJ OVO** zato što: `When a programmer first creates his code, only he and God know how it works, and after a few months only God knows` <br>
 > Nemoj da zezneš ovo, da svakog zbuniš, pročitaj do kraja, i `take it to heart`
 
 
