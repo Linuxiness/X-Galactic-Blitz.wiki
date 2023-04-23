@@ -29,7 +29,7 @@ Inspirisana je sa SpaceX.
 ## Don't forget to READ ME 
 
 
-[Proveri README ](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/READ-ME--%F0%9F%98%A5-%F0%9F%A5%BA)
+[Proveri README ](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/READ-ME)
 
 
 ## Resources
