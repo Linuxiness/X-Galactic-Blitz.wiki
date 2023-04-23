@@ -4,7 +4,7 @@ X-Galactic-Blitz: Defending Earth with SpaceX
 
 ------
 
-# Hello Fellow citizen
+# Hello fellow citizen
 Welcome to ultimate... 
 <br><br>
 
