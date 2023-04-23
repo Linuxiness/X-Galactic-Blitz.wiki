@@ -90,6 +90,8 @@ Split a feature‘s implementation into logical chunks that can be completed qui
 
 ### Test Your Code Before You Commit
 Resist the temptation to commit something that you «think» is completed. Test it thoroughly to make sure it really is completed and has no side effects (as far as one can tell). While committing half-baked things in your local repository only requires you to forgive yourself, having your code tested is even more important when it comes to pushing/sharing your code with others.
+<br>Ne moras zuriti sa testing, to moze na kraju xD, samo je bitno, da pre nego merge-ujes u `develop` branch, da je testing isto ubačeno (jer to se trazi od predmeta, da sve ima fulirano, a to što u svoj branch negde nisi odmah napisao tests, nije bitno, samo je bitno da ga ima na kraju kada sredis sve ) ...
+Ali ne zaboravi sta si sve radio, da bi te stvari testing uradio...
 
 ### Write Good Commit Messages
 Begin your message with a short summary of your changes (up to 50 characters as a guideline). Separate it from
