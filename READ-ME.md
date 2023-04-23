@@ -2,6 +2,20 @@
 
 X-Galactic-Blitz: Defending Earth with SpaceX
 
+--------
+
+# Ej !
+
+Nemoj da me pitaš `koji deo posla ja treba da radim`.
+<br>
+Izaberi bilo šta, što misliš da znaš da uradiš iz Issues, i uradi.. 
+"Assign" yourself, i radi na jedan Issue at the time. 
+<br>Ako rešiš sve, super. Olakšao si svima, da dobiju bodove.
+<br>
+Jer ima dovoljno, kompleksnosti u tim Issues, da se moze kreirati jos dodatne funkcionalnosti, tako da samo ti počni da radiš na neki od Issues il ubaci neki novu funkcionalnost, koji si primetio da zelis da dodas
+
+--------
+
 ## Info
 Ovde (Wiki) stavljamo sve za dijagrame, dokumentaciju ... 
 
