@@ -2,6 +2,15 @@
 
 X-Galactic-Blitz: Defending Earth with SpaceX
 
+------
+
+# Hello Fellow citizen
+Welcome to ultimate... 
+<br><br>
+
+![](https://i.imgur.com/52HeJRU.gif)
+
+
 --------
 
 # Ej !
