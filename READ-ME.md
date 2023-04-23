@@ -115,6 +115,8 @@ i tu treba u okviru vaše grupice, da stavljate sve u vezi vašeg dijela posla. 
 
 Labels bez broja, vazi za cijeli program, van vašeg dijela posla, koji treba ili zajednički effort, ili neko drugi u okviru naše grupe, da odradi.. (tu mozes ubaciti feature improvements i slicno.. da to bude dokumentovano ... )
 
+- Jos jedan note u vezi Issues:
+U `Closed`, svi koji imaju [closed this as not planned](https://github.com/Linuxiness/X-Galactic-Blitz/issues?q=is%3Aissue+is%3Aclosed+archived%3Afalse+reason%3A%22not+planned%22) , to znači, da je to nesto, sto je ideja, da se to moglo uraditi, ali se odustalo od toga i nije se implementiralo, zato sto nije prioritet i zato sto nije relevantno (zahteva mnogo vise koda, i custom solutions, koje mozda u pygame to nije optimalno raditi). Tako da imaj na umu, ako nema više nijedna ideja, kako bismo mogli poboljšati igru, ovakvi tipovi issues, su tu da do kraja doradimo igru na sve načine.
 
 ## Milestones
 Takođe, ako oćeš, koristi [Milestones](https://github.com/Linuxiness/X-Galactic-Blitz/milestones), da lakse organizujes issues na kojima radis trenutno. 
