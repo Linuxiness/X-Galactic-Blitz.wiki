@@ -1,4 +1,4 @@
-Game inspired by SpaceX founder Elon Musk 🚀 🌕
+Game inspired by **SpaceX** founder _**Elon Musk**_ 🚀 🌕
 
 ![](https://i.imgur.com/a7bO549.png)
 
