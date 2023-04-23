@@ -3,7 +3,7 @@
 X-Galactic-Blitz: Defending Earth with SpaceX
 
 ## Info
-Ovde (Wiki) stavljamo sve za dijagrame, use cases , dokumentaciju ... 
+Ovde (Wiki) stavljamo sve za dijagrame, dokumentaciju ... 
 
 ovde moze i tabele (kreiraj ovde direktno u markdown (da bi bilo pregledno.. ) ) i sve fajlove koji se kreiraju u gaphor stavljati.. 
 da bi bilo pregledno.. 
