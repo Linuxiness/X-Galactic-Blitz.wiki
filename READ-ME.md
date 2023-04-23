@@ -128,6 +128,8 @@ U `Closed`, svi koji imaju [closed this as not planned](https://github.com/Linux
 ## Milestones
 Takođe, ako oćeš, koristi [Milestones](https://github.com/Linuxiness/X-Galactic-Blitz/milestones), da lakse organizujes issues na kojima radis trenutno. 
 I time je to kao tracker, kolko je odrađeno.. i kada i šta.. 
+<br>
+I time da znaš, koliko ti je još ostalo da odradiš, od svih tih Issues
 
 
 ## Discussions
