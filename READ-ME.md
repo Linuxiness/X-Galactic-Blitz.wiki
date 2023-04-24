@@ -192,6 +192,8 @@ I takodje, branches `develop-group1`, `develop-group2`, `develop-group3`, su ist
 <br>
 Prvi merge-u, ovi `patch-#` koji se kreiraju, obavezno obrisite, da se ne clutter-uje :O , ostavite samo ono na čemu radite, i kada zavrsite sa branch nekim, (neki side feature ? ), i merge-ujete, zatvorite isto takodje.. 
 <br>
+Kada središ sve što treba i ubaciš u `develop-group#`, onda samo pull request, i biću obavešten. Ako nema konflikata i ako cijeli kod u cjelini radi sa svime ostalime, onda ću ga mergovati. I to je to.
+<br>
 Samo pazite da ne obrisete `develop-group1-3`, iako msm, da neće ni dozvoliti da se obriše.. 
 
 ---------
