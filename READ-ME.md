@@ -46,12 +46,17 @@ Wiki je reversible kao i github, u slučaju da nesto [zezneš mozes ispraviti i 
 ---------
 ### Ko je u koju grupicu: 
 ```
-group1 - igor lerinc
+group0 - igor lerinc 
+
+group1 - 
 
 group2 - 
 
 group3 - 
 ```
+<br>
+Ove grupice su tu, ako neko od vas, po dvoje, zeli da radi, na taj jedan feature ako je teško. 
+Premda (jedan) issue je sasvim obiman za jednu osobu da reši, ali eto, ovde stoji, da ima sve.. 
 
 
 
