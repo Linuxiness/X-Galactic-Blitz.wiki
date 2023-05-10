@@ -31,6 +31,9 @@ Inspirisana je sa SpaceX.
 
 [Proveri README ](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/READ-ME)
 
+[FORMALNA-DEFINICIJA](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/FORMALNA-DEFINICIJA)
+
+[Dokumentacija koda overview](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview)
 
 ## Resources
 [Table generator (choose markdown)](https://tablesgenerator.com/markdown_tables)
