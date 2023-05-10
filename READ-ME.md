@@ -174,7 +174,7 @@ I takodje, sva diskusija u okviru pod-grupica, ili cijele grupe, se obavlja iskl
 
 Docs (dokumentacija), moze biti korišćeno da dokumentuješ opis kako raditi sa tom funkcijom, koji su mu input parametri, kao i ako je neka kompleksnija funkcija, da opišeš detaljnije tu funkciju. Sve ostalo, dovoljno je komentari u kodu.. 
 
-- Koristi [ovde sva docs](https://x-galaxtic-blitz.gitbook.io/x-galactic-blitz/), prijavi se [ovde](https://app.gitbook.com/invite/c5Be2jwzY5l1d0zo6qK2/xpPqQSlkkO48sM6nCQnM)
+- Ovde u wiki piši.. 
 
 - A u sami source code koristiš [docstring](https://realpython.com/documenting-python-code/#documenting-your-python-code-base-using-docstrings), da bi samo, tu imao, neki kratki docs.. <br>
 Koji se poziva sa `help(func_name)` ili `print(func_name.__doc__)`  gde je `func_name` ime funkcije ispod koje si napisao doc string...
