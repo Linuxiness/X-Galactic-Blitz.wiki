@@ -1,11 +1,11 @@
-Classes<br>
+## Classes<br>
 [Ship](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Ship)<br>
 [Player](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Player)<br>
 [Enemy](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Enemy)<br>
 
 
 
-Functions<br>
+## Functions<br>
 [Collisions](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Collisions)<br>
 [Collision function](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Collide-function)<br>
 [Background music](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Background-music)<br>
@@ -17,5 +17,5 @@ Functions<br>
 [main_menu](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Main_menu)<br>
 
 
-Other<br>
+## Other<br>
 [words file](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/words-file)<br>
