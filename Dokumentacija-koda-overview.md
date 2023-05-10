@@ -16,6 +16,8 @@
 
 [main_menu](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Main_menu)<br>
 
+[redraw_window funkcija](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/redraw_window-funkcija)
+
 
 ## Other<br>
 [words file](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/words-file)<br>
