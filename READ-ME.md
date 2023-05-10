@@ -172,17 +172,12 @@ I takodje, sva diskusija u okviru pod-grupica, ili cijele grupe, se obavlja iskl
 
 ## Docs
 
-Docs (dokumentacija), moze biti korišćeno da dokumentuješ opis šta _kod_ radi, odnosno, njene funkcije.
+Docs (dokumentacija), moze biti korišćeno da dokumentuješ opis kako raditi sa tom funkcijom, koji su mu input parametri, kao i ako je neka kompleksnija funkcija, da opišeš detaljnije tu funkciju. Sve ostalo, dovoljno je komentari u kodu.. 
 
-- Mozes staviti ovde (wiki [Dokumentacija](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview),
-u njoj, stavi sve što već ima u source code, samo referencira sa [permanent link to a code snippet](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet).
-Ovo je samo high level overview, da bi smo znali, gde se sve nalaze docs u kodu, i gde je šta sve 
+- Koristi [ovde sva docs](https://x-galaxtic-blitz.gitbook.io/x-galactic-blitz/)
 
-- A u sami source code koristiš [docstring](https://realpython.com/documenting-python-code/#documenting-your-python-code-base-using-docstrings), i taj docstring referenciras, u ovaj gore pomenuti Wiki fajl.. da je čitljivo.
-
-- Takođe je poželjno da kreiraš posebni Wiki page za docs, za taj dio, koji radis, npr. da bi u potpunosti  opisao sve veze funkcionalnosti među svim objektima, na jednom papiru.. (da, veoma je pozeljno). I ove dokumente takođe, referenciraj u Docs.. 
-
-
+- A u sami source code koristiš [docstring](https://realpython.com/documenting-python-code/#documenting-your-python-code-base-using-docstrings), da bi samo, tu imao, neki kratki docs.. <br>
+Koji se poziva sa `help(func_name)` ili `print(func_name.__doc__)`  gde je `func_name` ime funkcije ispod koje si napisao doc string...
 
 ## Comments
 [Best practices](https://stackoverflow.blog/2021/12/23/best-practices-for-writing-code-comments/)
