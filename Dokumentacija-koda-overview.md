@@ -1,3 +1,5 @@
+[Lepše struktuirana docs](https://x-galaxtic-blitz.gitbook.io/x-galactic-blitz/)
+
 ## Classes<br>
 [Ship](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Ship)<br>
 [Player](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Player)<br>
