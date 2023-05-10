@@ -177,7 +177,8 @@ Docs (dokumentacija), moze biti korišćeno da dokumentuješ opis kako raditi sa
 
 - Mozes staviti ovde (wiki [Dokumentacija](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview),
 u njoj, stavi sve što već ima u source code, samo referencira sa [permanent link to a code snippet](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet).
-Ovo je samo high level overview, da bi smo znali, gde se sve nalaze docs u kodu, i gde je šta sve 
+Takođe, ima i [ovde](https://docs.google.com/document/d/1pZIDQpLud07NYHRi7A4La0uZnn1pSfFZsgGgxT9DAbE/edit?usp=sharing) , jer podrzava linking.. 
+
 
 
 - A u sami source code koristiš [docstring](https://realpython.com/documenting-python-code/#documenting-your-python-code-base-using-docstrings), da bi samo, tu imao, neki kratki docs.. <br>
