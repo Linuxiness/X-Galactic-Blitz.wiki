@@ -20,7 +20,8 @@ U našem slučaju, to je sve dokumentovano, koristeći u potpunosti GitHub platf
 <br><br>
 Inspirisana je sa SpaceX. 
 
-<br>
+<br><br><br>
+Ako ima "Tests passing" onda to dokazuje da zaista napisani testovi, funkcionišu kako treba.
 
 
 
