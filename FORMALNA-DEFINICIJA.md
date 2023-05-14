@@ -10,3 +10,6 @@
 
 ---------------------------
 
+
+[Sistemski dijagram sekvenci](https://www.mediafire.com/file/xl4vt8cs3gw8f0u/Sistemski+dijagram+sekvenci.gaphor/file) - [pdf](https://www.mediafire.com/file/mwfesfqh7b9rgxj/Sistemski_dijagram_sekvenci.pdf/file)
+
