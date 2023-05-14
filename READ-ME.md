@@ -97,7 +97,8 @@ Split a feature‘s implementation into logical chunks that can be completed qui
 Resist the temptation to commit something that you «think» is completed. Test it thoroughly to make sure it really is completed and has no side effects (as far as one can tell). While committing half-baked things in your local repository only requires you to forgive yourself, having your code tested is even more important when it comes to pushing/sharing your code with others.
 <br>Ne moras zuriti sa testing, to moze na kraju xD, samo je bitno, da pre nego merge-ujes u `develop` branch, da je testing isto ubačeno (jer to se trazi od predmeta, da sve ima fulirano, a to što u svoj branch negde nisi odmah napisao tests, nije bitno, samo je bitno da ga ima na kraju kada sredis sve ) ...
 Ali ne zaboravi sta si sve radio, da bi te stvari testing uradio...
-<br>Koristimo GitHub Actions, da automatski testira kod. 
+<br>Koristimo GitHub Actions, da automatski testira kod. Znači, mora da bude zeleno ! i onda su svi tests uspeli ! <br>
+U `tests/` folder stavljaj, i ako imaš problema sa Github Actions, obrati mi se (igor), ali naravno obrati paznju da na tvoj lokalni passuje tests (mozes videti log output od Github Action.. pa mozda i sam znaćeš da rešiš)
 
 
 ### Write Good Commit Messages
