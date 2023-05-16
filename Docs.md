@@ -10,19 +10,19 @@
 ## Functions<br>
 [Collisions](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#collisions)<br>
 [Collision function](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#collide-function)<br>
-[Background music](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#background-music)<br>
-[uklanjanje karaktera s labela](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#uklanjanje-karaktera-s-labela)<br>
+[Background music](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#background-music)<br>
+[uklanjanje karaktera s labela](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#uklanjanje-karaktera-s-labela)<br>
 <br>
-[main()](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#main)<br>
-[main(), code snippet, check lives func.](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#main-code-snippet-check-lives-func)<br>
+[main()](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#main)<br>
+[main(), code snippet, check lives func.](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#main-code-snippet-check-lives-func)<br>
 
-[main_menu](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#main_menu)<br>
+[main_menu](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#main_menu)<br>
 
-[redraw_window funkcija](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#redraw_window-funkcija)
+[redraw_window funkcija](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#redraw_window-funkcija)
 
 
 ## Other<br>
-[words file](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#words-file)<br>
+[words file](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#words-file)<br>
 
 
 ------------------------------
