@@ -23,3 +23,11 @@
 
 ## Other<br>
 [words file](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/words-file)<br>
+
+
+------------------------------
+
+# Ship
+### Class Ship
+
+Ship Parent class to inherit player and enemy ship class
