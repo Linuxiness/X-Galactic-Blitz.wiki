@@ -34,7 +34,7 @@ Ako ima "Tests passing" onda to dokazuje da zaista napisani testovi, funkcioniš
 
 [FORMALNA-DEFINICIJA](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/FORMALNA-DEFINICIJA)
 
-[Dokumentacija koda overview](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview)
+[Docs](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs)
 
 ## Resources
 [Table generator (choose markdown)](https://tablesgenerator.com/markdown_tables)
