@@ -32,6 +32,7 @@
 
 Ship Parent class to inherit player and enemy ship class
 
+------------------------------
 
 # Player
 ### class Player
@@ -40,6 +41,7 @@ Player Ship class which inherits from Ship class
 
 1. The line of code `self.mask = pygame.mask.from_surface(self.ship_img)` creates a collision mask for the enemy ship based on its image. A collision mask is a `Mask` object that is used to detect collisions between two objects in a game. The `from_surface` method of the `pygame.mask` module creates a `Mask` object from a given image `Surface`.
 
+------------------------------
 
 # Enemy
 ### class Enemy
@@ -58,6 +60,8 @@ Function Collisions
 Funkcija za detekciju collisions
 Posto su enemy i player objekti, mi prosleđujemo: `collide(enemy, player)`, sto znaci, da je prvi objekat `enemy` ship, drugi objekat `player` ship
 
+
+------------------------------
 
 # Collide function
 ### Funkcija za detekciju collisions
@@ -80,7 +84,7 @@ Calculate the offset between the positions of the two objects in the x and y dir
 Call the overlap method of the collision mask of obj1 with the collision mask of obj2 as its argument. The overlap method returns a pygame.Rect object representing the overlapping area of the two masks, or None if the masks don't overlap.
 If the return value is not None, it means that the two objects have collided, so the function returns True. Otherwise, it returns False.
 
-
+------------------------------
 
 # Background music
 
@@ -94,6 +98,7 @@ Load and start background music<br>
 Stop background music<br>
 ```stop_music()```
 
+------------------------------
 
 # uklanjanje karaktera s labela
 ### funkcija da skloni karakter sa label-a
@@ -103,6 +108,7 @@ funkcija da skloni karakter sa label-a
 input parametara je: keymap[event.key], enemies
 keymap[event.key] - vrednost iz dictionary za taj key - dobija samo value ! enemies - enemies lista (koju on menja direktno.. jer je po referenci.. )
 
+------------------------------
 
 # main()
 ### glavni dio funkcionalnosti
@@ -132,7 +138,7 @@ objasnjenje u `main() `za code snippet:
 ```
 
 
-
+------------------------------
 
 # main(), code snippet, check lives func.
 #### provera, da li imamo dovoljno zivota, da nastavimo igrati.
@@ -154,11 +160,14 @@ if lost:
 ```
 
 
+------------------------------
+
 # Main_menu
 ### launch screen
 
 Prva funkcija koja se pokreće, spawnuje main() (main loop programa), restartuje main loop kada se završi igra
 
+------------------------------
 
 # redraw_window funkcija
 The function `redraw_window` takes four parameters: `WIN`, `BG`, `scroll`, and `tiles`. 
@@ -188,6 +197,7 @@ If the player has lost the game (a boolean value called `lost` is True), a "YOU 
 Finally, the function updates the display using `pygame.display.update()`, and returns the updated `scroll` value. The `scroll` value is used to keep track of how much the background should scroll on the next frame of the game.
 
 
+------------------------------
 
 # words file
 `./words.py` je za svu listu riječi koje on shuffle.
