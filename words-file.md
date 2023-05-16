@@ -1,1 +1,0 @@
-`./words.py` je za svu listu riječi koje on shuffle.
