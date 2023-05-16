@@ -1,7 +1,7 @@
 [Lepše struktuirana docs](https://x-galaxtic-blitz.gitbook.io/x-galactic-blitz/)
 
 ## Classes<br>
-[Ship](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Ship)<br>
+[Ship](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#ship)<br>
 [Player](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Player)<br>
 [Enemy](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Enemy)<br>
 
