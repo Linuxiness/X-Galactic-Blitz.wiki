@@ -10,8 +10,8 @@
 
 ---------------------------
 
-
+# Sistemski dijagram sekvenci
 [Sistemski dijagram sekvenci](https://www.mediafire.com/file/xl4vt8cs3gw8f0u/Sistemski+dijagram+sekvenci.gaphor/file) - [pdf](https://www.mediafire.com/file/mwfesfqh7b9rgxj/Sistemski_dijagram_sekvenci.pdf/file)
 
-
+# Dijagrami sekvenci objekata
 [Dijagrami sekvenci objekata](https://www.mediafire.com/file/jz0v4dgcfqilyfj/Dijagrami+sekvenci+objekata.gaphor/file) - [pdf](https://www.mediafire.com/file/ttxoux4sipofrix/Dijagrami_sekvenci_objekata.pdf/file)
