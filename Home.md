@@ -30,7 +30,7 @@ Ako ima "Tests passing" onda to dokazuje da zaista napisani testovi, funkcioniš
 ## Don't forget to READ ME 
 
 
-[Proveri README ](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/READ-ME)
+[README](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/READ-ME)
 
 [FORMALNA-DEFINICIJA](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/FORMALNA-DEFINICIJA)
 
