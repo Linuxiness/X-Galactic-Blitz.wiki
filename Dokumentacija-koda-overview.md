@@ -2,27 +2,27 @@
 
 ## Classes<br>
 [Ship](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#ship)<br>
-[Player](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Player)<br>
-[Enemy](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Enemy)<br>
+[Player](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#player)<br>
+[Enemy](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#enemy)<br>
 
 
 
 ## Functions<br>
-[Collisions](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Collisions)<br>
-[Collision function](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Collide-function)<br>
-[Background music](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Background-music)<br>
-[uklanjanje karaktera s labela](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/uklanjanje-karaktera-s-labela)<br>
+[Collisions](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#collisions)<br>
+[Collision function](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#collide-function)<br>
+[Background music](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#background-music)<br>
+[uklanjanje karaktera s labela](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#uklanjanje-karaktera-s-labela)<br>
 <br>
-[main()](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/main())<br>
-[main(), code snippet, check lives func.](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/main(),-code-snippet,-check-lives-func.)<br>
+[main()](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#main)<br>
+[main(), code snippet, check lives func.](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#main-code-snippet-check-lives-func)<br>
 
-[main_menu](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Main_menu)<br>
+[main_menu](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#main_menu)<br>
 
-[redraw_window funkcija](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/redraw_window-funkcija)
+[redraw_window funkcija](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#redraw_window-funkcija)
 
 
 ## Other<br>
-[words file](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/words-file)<br>
+[words file](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#words-file)<br>
 
 
 ------------------------------
