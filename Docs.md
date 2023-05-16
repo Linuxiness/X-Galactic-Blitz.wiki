@@ -1,15 +1,15 @@
 [Lepše struktuirana docs](https://x-galaxtic-blitz.gitbook.io/x-galactic-blitz/)
 
 ## Classes<br>
-[Ship](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#ship)<br>
-[Player](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#player)<br>
-[Enemy](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#enemy)<br>
+[Ship](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#ship)<br>
+[Player](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#player)<br>
+[Enemy](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#enemy)<br>
 
 
 
 ## Functions<br>
-[Collisions](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#collisions)<br>
-[Collision function](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#collide-function)<br>
+[Collisions](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#collisions)<br>
+[Collision function](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Docs#collide-function)<br>
 [Background music](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#background-music)<br>
 [uklanjanje karaktera s labela](https://github.com/Linuxiness/X-Galactic-Blitz/wiki/Dokumentacija-koda-overview#uklanjanje-karaktera-s-labela)<br>
 <br>
