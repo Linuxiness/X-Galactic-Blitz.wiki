@@ -30,35 +30,35 @@
 # Ship
 ### Class Ship
 
-Ship Parent class to inherit player and enemy ship class
+Ship Roditeljska klasa odakle klase Player i Enemy mogu nasleđivati ovu klasu (Ship)
 
 ------------------------------
 
 # Player
 ### class Player
-Player Ship class which inherits from Ship class
+Player ship klasa koja nasleđuje iz klase Ship
 
-
-1. The line of code `self.mask = pygame.mask.from_surface(self.ship_img)` creates a collision mask for the enemy ship based on its image. A collision mask is a `Mask` object that is used to detect collisions between two objects in a game. The `from_surface` method of the `pygame.mask` module creates a `Mask` object from a given image `Surface`.
+1. Linija koda `self.mask = pygame.mask.from_surface(self.ship_img)` stvara collision mask za enemy ship na osnovu svoje slike. Collision mask je `Mask` objekat koji se koristi za otkrivanje sudara između dva objekta u igri.  `from_surface` metod od `pygame.mask` modula kreira `Mask` objekat od datog  image `Surface`.
 
 ------------------------------
 
 # Enemy
 ### class Enemy
 
-Enemy ship class which inherits from ship class<br><br>
+Enemy ship klasa koja nasleđuje iz klase Ship<br><br>
 
-The line of code `self.mask = pygame.mask.from_surface(self.ship_img)` creates a collision mask for the enemy ship based on its image. A collision mask is a `Mask` object that is used to detect collisions between two objects in a game. The `from_surface` method of the `pygame.mask` module creates a `Mask` object from a given image `Surface`.
+Linija koda `self.mask = pygame.mask.from_surface(self.ship_img)` stvara collision mask za enemy ship na osnovu svoje slike. Collision mask je `Mask` objekat koji se koristi za otkrivanje sudara između dva objekta u igri.  `from_surface` metod od `pygame.mask` modula kreira `Mask` objekat od datog  image `Surface`.
 
 
 
 ------------------------------
 
 # Collisions
-Function Collisions
+Funkcija Collisions
 
-Funkcija za detekciju collisions
-Posto su enemy i player objekti, mi prosleđujemo: `collide(enemy, player)`, sto znaci, da je prvi objekat `enemy` ship, drugi objekat `player` ship
+Funkcija za detekciju sudara. 
+Pošto su enemy i player objekti, mi prosleđujemo: `collide(enemy, player)`, sto znaci, da je prvi objekat enemy ship, drugi objekat `player` ship
+
 
 
 ------------------------------
@@ -76,37 +76,39 @@ return obj1.mask.overlap(obj2.mask, (offset_x, offset_y)) != None
 
 ```
 
+Znači, pošto su `enemy` i `player` objekti, mi prosleđujemo: `collide(enemy, player)`, sto znaci, da je prvi objekat `enemy ship`, drugi objekat `player ship` (ti naravno, gubis lives, ako enemy predje liniju ispod ekrana).
 
-znaci, posto su enemy i player objekti, mi prosleđujemo: collide(enemy, player), sto znaci, da je prvi objekat enemy ship, drugi objekat player ship (ti naravno, gubis lives, ako enemy predje liniju ispod ekrana).
+
+Izračunaj `offset` između pozicija dva objekta u x i y pravcima. `Offset` je razlika između x i y koordinata od obj2 i obj1. Pozovi `overlap` metod od `collision mask` od obj1 sa `collision mask` od obj2 kao svoj argument. `overlap` metoda vraća `pygame.Rect` objekat koji predstavlja oblast preklapanja dve maske, ili `None` ako se maske ne preklapaju. Ako povratna vrednost nije `None`, to znači da su se dva objekta sudarila, pa funkcija vraća `True`. U suprotnom, vraća se `False`.
 
 
-Calculate the offset between the positions of the two objects in the x and y directions. The offset is the difference between the x and y coordinates of obj2 and obj1, respectively.
-Call the overlap method of the collision mask of obj1 with the collision mask of obj2 as its argument. The overlap method returns a pygame.Rect object representing the overlapping area of the two masks, or None if the masks don't overlap.
-If the return value is not None, it means that the two objects have collided, so the function returns True. Otherwise, it returns False.
 
 ------------------------------
 
 # Background music
 
-Functions to Manage Background music
+Funkcije za upravljanje muzikom u pozadini
 
-Load and start background music<br>
+Učitajte i pokrenite muziku u pozadini<br>
 `background_music()`
 
 <br>
 
-Stop background music<br>
+Zaustavite muziku u pozadini<br>
 ```stop_music()```
 
 ------------------------------
 
 # uklanjanje karaktera s labela
+
 ### funkcija da skloni karakter sa label-a
 
 
-funkcija da skloni karakter sa label-a
-input parametara je: keymap[event.key], enemies
-keymap[event.key] - vrednost iz dictionary za taj key - dobija samo value ! enemies - enemies lista (koju on menja direktno.. jer je po referenci.. )
+Funkcija da skloni karakter sa label-a
+input parametara je: `keymap[event.key], enemies`
+`keymap[event.key]` - vrednost iz dictionary za taj key - dobija samo `value` ! 
+`enemies` - enemies lista (koju on menja direktno.. jer je po referenci.. )
+
 
 ------------------------------
 
@@ -170,35 +172,31 @@ Prva funkcija koja se pokreće, spawnuje main() (main loop programa), restartuje
 ------------------------------
 
 # redraw_window funkcija
-The function `redraw_window` takes four parameters: `WIN`, `BG`, `scroll`, and `tiles`. 
+Funkcija `redraw_window` uzima četiri parametra: `WIN`, `BG`, `scroll`, i `tiles`.
 
 
 -----
 ## Scrollable background 
 
-`WIN` is a Pygame window object that is used to display game elements such as text and images. `BG` is an image representing the game's background. `scroll` is an integer value that determines how much the background should scroll vertically, and `tiles` is an integer value that determines the number of tiles (copies) of the background image that should be displayed.
+`WIN` je Pygame prozorski objekat koji se koristi za prikaz elemenata igre kao što su tekst i slike.<br>
+`BG` je slika koja predstavlja pozadinu igre. <br>
+`scroll` je celobrojna vrednost koja određuje koliko pozadina treba da se pomera vertikalno, i tiles je celobrojna vrednost koja određuje broj pločica (kopija) pozadinske slike koja treba da se prikaže.<br>
+Funkcija koristi petlju za crtanje više kopija pozadinske slike, vertikalno za vrednost `scroll` varijable. Petlja se nastavlja sve dok se ne nacrta (draw) određeni (specified) broj `tiles`.  <br>
+Nakon crtanja pozadine, funkcija crta tekstualne oznake za trenutni nivo igrača i broj života. Oznake se kreiraju korišćenjem Pygame font objekta pod nazivom  `main_font`, i prikazuju se pomoću `WIN.blit()`.<br><br>
 
-
-
-Function uses a loop to draw multiple copies of the background image, each offset vertically by the `scroll` value. The loop continues until the specified number of `tiles` has been drawn.
-
-After drawing the background, the function draws text labels for the player's current level and number of lives. The labels are created using a Pygame font object called `main_font`, and are displayed using `WIN.blit()`.
 
 
 ------------
 
 
-Next, the function draws all of the enemies in a list called `enemies` using a for loop. Each enemy is drawn using the `enemy.draw()` method.
-
-The player is then drawn using the `player.draw()` method.
-
-If the player has lost the game (a boolean value called `lost` is True), a "YOU LOST!" label is created and displayed in the center of the screen.
-
-Finally, the function updates the display using `pygame.display.update()`, and returns the updated `scroll` value. The `scroll` value is used to keep track of how much the background should scroll on the next frame of the game.
+Zatim, funkcija crta sve neprijatelje na listi pod nazivom `enemies` korišćenjem for petlje. Svaki neprijatelj je nacrtan (drawn) pomoću  `enemy.draw() metode.<br>
+Player se zatim crta pomoću `player.draw()` metodom.<br>
+Ako je igrač izgubio igru ( boolean vrednost pod nazivom `lost` je True), “YOU LOST!” label je napravljen  i prikazan u centru ekrana.<br>
+Konačno, funkcija ažurira ekran koristeći `pygame.display.update()`, i vraća ažuriranu `scroll` vrednost.  `scroll` vrednost koristi se za praćenje koliko pozadina treba da se pomera na sledećem frejmu (frame)  igre.<br>
 
 
 ------------------------------
 
 # words file
-`./words.py` je za svu listu riječi koje on shuffle.
+`./words.py` je za svu listu riječi koje on  meša (shuffle).
 
