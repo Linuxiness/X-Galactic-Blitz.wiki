@@ -64,7 +64,7 @@ Pošto su enemy i player objekti, mi prosleđujemo: `collide(enemy, player)`, st
 ------------------------------
 
 # Collide function
-### Funkcija za detekciju collisions
+### Funkcija za detekciju sudara
 
 [permalink](https://github.com/Linuxiness/X-Galactic-Blitz/blob/1b124be56e7bf5720539eeb79b8247764bb82349/main.py#L207C1-L210)
 
@@ -200,5 +200,5 @@ Konačno, funkcija ažurira ekran koristeći `pygame.display.update()`, i vrac�
 ------------------------------
 
 # words file
-`./words.py` je za svu listu riječi koje on  meša (shuffle).
+`./words.py` je za svu listu riječi koje on meša (shuffle).
 
