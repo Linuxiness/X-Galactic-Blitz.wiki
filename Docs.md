@@ -104,10 +104,10 @@ Zaustavite muziku u pozadini<br>
 ### funkcija da skloni karakter sa label-a
 
 
-Funkcija da skloni karakter sa label-a
-input parametara je: `keymap[event.key], enemies`
-`keymap[event.key]` - vrednost iz dictionary za taj key - dobija samo `value` ! 
-`enemies` - enemies lista (koju on menja direktno.. jer je po referenci.. )
+Funkcija da skloni karakter sa label-a<br>
+input parametara je: `keymap[event.key], enemies`<br>
+`keymap[event.key]` - vrednost iz dictionary za taj key - dobija samo `value` ! <br>
+`enemies` - enemies lista (koju on menja direktno.. jer je po referenci.. )<br>
 
 
 ------------------------------
@@ -191,7 +191,7 @@ Nakon crtanja pozadine, funkcija crta tekstualne oznake za trenutni nivo igrača
 ------------
 
 
-Zatim, funkcija crta sve neprijatelje na listi pod nazivom `enemies` korišćenjem for petlje. Svaki neprijatelj je nacrtan (drawn) pomoću  `enemy.draw() metode.<br>
+Zatim, funkcija crta sve neprijatelje na listi pod nazivom `enemies` korišćenjem for petlje. Svaki neprijatelj je nacrtan (drawn) pomoću  `enemy.draw() metode.`<br>
 Player se zatim crta pomoću `player.draw()` metodom.<br>
 Ako je igrač izgubio igru ( boolean vrednost pod nazivom `lost` je True), “YOU LOST!” label je napravljen  i prikazan u centru ekrana.<br>
 Konačno, funkcija ažurira ekran koristeći `pygame.display.update()`, i vraća ažuriranu `scroll` vrednost.  `scroll` vrednost koristi se za praćenje koliko pozadina treba da se pomera na sledećem frejmu (frame)  igre.<br>
