@@ -2,10 +2,10 @@
 
 | Identifier 	| User Story                                      	| Size           	|
 |------------	|-------------------------------------------------	|----------------	|
-| UC-01      	| Starting a new game, on button in launch screen 	| 2 points (pts) 	|
-| UC-02      	| Shooting enemies by typing words below them     	| 10 pts         	|
-| UC-03      	| Power-up, when <Enter> is pressed               	| 13 pts         	|
-| UC-04      	| Game over, when enemy touches your ship         	| 2 pts          	|
+| UC-01      	| Pokretanje nove igre, na dugmetu na ekranu za pokretanje 	| 2 points (pts) 	|
+| UC-02      	| Pucanje u neprijatelje ispisivanjem reči ispod njih     	| 10 pts         	|
+| UC-03      	| Uključivanje, kada se pritisne <Enter>               	| 13 pts         	|
+| UC-04      	| Igra je gotova kada izgubiš sve živote         	| 2 pts          	|
 
 
 ---------------------------
