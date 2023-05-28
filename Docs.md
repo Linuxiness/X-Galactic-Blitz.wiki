@@ -144,15 +144,17 @@ objasnjenje u `main() `za code snippet:
 
 # main(), code snippet, check lives func.
 #### provera, da li imamo dovoljno zivota, da nastavimo igrati.
-Check if the number of remaining lives is less than or equal to 0. If it is, set the lost variable to True, which indicates that the game has been lost. Also, increment the lost_count variable by 1.
+Proveri da li je broj preostalih života manji ili jednak 0. Ako jeste, podesi `lost` varijablu na True, što ukazuje da je igra izgubljena. Takođe, povećaj  `lost_count` varijablu za 1.<br><br>
 
 
 
-- Ako je igra izgubljena jer nema vise zivota, onda u sledeci if case (odmah posle ovog, ne ceka sledeci loop), on ce da proveri da li je lost varijable True. ako jeste, onda, ce da proveri, da li je igra izgubljena duze od 3 sekundi (znaci, lost_count ce da se povecava, dok ne dodje do 3 sekundi.. ). i onda run varijabla ce se stavit na False. sto ce halt-ovati main loop (zato sto u sami while loop stoji: while run: , sto znaci, da while petlja izvrsava, dokle god, je run True.. sto u ovaj slucaj, pri sledecoj iteraciji za while petlju, nece biti True, i igra ce se zaustaviti)
+- Ako je igra izgubljena jer nema vise zivota, onda u sledeci `if` case (odmah posle ovog, ne ceka sledeci loop), on ce da proveri da li je `lost` varijable `True`. ako jeste, onda, ce da proveri, da li je igra izgubljena duze od 3 sekundi (znaci, `lost_count` ce da se povecava, dok ne dodje do 3 sekundi.. ). i onda `run` varijabla ce se stavit na `False`. sto ce _halt-ovati_ main loop (zato sto u sami `while` loop stoji: `while run:` , sto znaci, da while petlja izvrsava, dokle god, je `run True..` sto u ovaj slucaj, pri sledecoj iteraciji zaustaviti)<br><br>
 
 
-- I takodje, ako smo izgubili, varijabla lost ce biti na True, i time ce se zaustaviti sve sto se kretalo, i nece moci da se krece nista vise.<br>
-       - I ovaj dio, ce da se execute i prikaze, kada se igra izgubi ! i time zavrsavajuci igru.. to je to.. 
+- I takodje, ako smo izgubili, varijabla `lost` ce biti na `True`, i time ce se zaustaviti sve sto se kretalo, i nece moci da se krece nista vise.<br>
+- I ovaj dio, ce da se izvrši, pokrene, (execute) i prikaze, kada se igra izgubi ! i time zavrsavajuci igru.. to je to.. <br>
+
+
 ```                   
 # IF WE LOSE
 if lost:
