@@ -27,3 +27,6 @@
 
 # Dijagrami sekvenci objekata
 [Dijagrami sekvenci objekata](https://www.mediafire.com/file/jz0v4dgcfqilyfj/Dijagrami+sekvenci+objekata.gaphor/file) - [pdf](https://www.mediafire.com/file/ttxoux4sipofrix/Dijagrami_sekvenci_objekata.pdf/file)
+
+# Dijagram klasa
+[Dijagram klasa](https://www.mediafire.com/file/jzi228m24meq38n/dijagram_klasa_app.diagrams.net/file) - [pdf](https://www.mediafire.com/file/hvxbbvtrsb4rnrw/dijagram+klasa.pdf/file)
